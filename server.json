@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.charlielz/kdp-interior-ai-mcp",
+  "description": "2026 Amazon KDP cover spine, bleed/gutter preflight, and 60% royalty Remote MCP server.",
+  "repository": {
+    "url": "https://github.com/CharlieLZ/kdp-interior-ai-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kdpinteriorai.com/mcp"
+    }
+  ]
+}
